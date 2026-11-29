@@ -1,0 +1,22 @@
+import turtle
+Sc = turtle.Screen()
+Sc.setup(500, 500)
+Sc.bgcolor('#0B102B')
+t = turtle.Turtle()
+t.speed(100)
+
+t.goto(0, -50)
+t.color('#FFAB00')
+t.begin_fill()
+t.circle(75)
+t.end_fill()
+
+t.penup()
+t.goto(30,-50)
+t.color('#0B102B')
+t.pendown()
+t.begin_fill()
+t.circle(75)
+t.end_fill()
+
+Sc.mainloop()
